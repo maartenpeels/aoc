@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-elfcode = "0.1.0"
+elfcode = "0.1.1"
 
 [build-dependencies]
-elfcode-build = "0.1.0"
+elfcode-build = "0.1.1"

@@ -27,9 +27,9 @@ dependencies = [
 
 [[package]]
 name = "elfcode"
-version = "0.1.0"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "10615c22e5ec0dadbb7f4d2513a8c65a3af4eaf221ce1723fe809600a251bed0"
+checksum = "7b001165574cef1cef7dccc0775a14bb1da78846ba0327159256a38737107835"
 dependencies = [
  "anyhow",
  "camino",
@@ -39,9 +39,9 @@ dependencies = [
 
 [[package]]
 name = "elfcode-build"
-version = "0.1.0"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f843d08e4af759c3035e06767cbb6c31ff9f7271f23c0679fb2fb6dcdb4b1481"
+checksum = "9ad33dacd71d27f6c3c5551937eeac704e8854f458d716a98ffc3a9bbc8ec1d8"
 dependencies = [
  "camino",
  "elfcode-core",
@@ -52,9 +52,9 @@ dependencies = [
 
 [[package]]
 name = "elfcode-core"
-version = "0.1.0"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5018ef577a2b66c3302820cdf06e7b76f175562df107e7c38b92df73077bc5dd"
+checksum = "f8eb684fc25e8e45f75b4f25ab881bf7566959fb8807930407cd8671fc6ef90c"
 dependencies = [
  "camino",
  "serde",
